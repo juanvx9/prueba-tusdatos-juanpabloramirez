@@ -1,0 +1,4 @@
+requests>=2.31
+duckdb>=1.0
+Faker>=25.0
+rapidfuzz>=3.9

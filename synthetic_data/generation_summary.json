@@ -1,0 +1,20 @@
+{
+  "seed": 20260626,
+  "db_path": "C:\\Users\\JuanPabloRamirez\\Desktop\\PT\\data\\processed\\sanciones.duckdb",
+  "sanctions_source": "raw_fallback",
+  "total_records": 10000,
+  "clean_records": 9200,
+  "match_counts": {
+    "EXACT_NAME": 200,
+    "TYPO_VARIATION": 200,
+    "PARTIAL_NAME": 200,
+    "ALIAS": 100,
+    "DOCUMENT": 100
+  },
+  "outputs": {
+    "terceros": "C:\\Users\\JuanPabloRamirez\\Desktop\\PT\\synthetic_data\\synthetic.csv",
+    "data_terceros": "C:\\Users\\JuanPabloRamirez\\Desktop\\PT\\data\\terceros.csv",
+    "matches_documentados": "C:\\Users\\JuanPabloRamirez\\Desktop\\PT\\synthetic_data\\matches_documentados.csv",
+    "variation_base_200": "C:\\Users\\JuanPabloRamirez\\Desktop\\PT\\synthetic_data\\variation_base_200.csv"
+  }
+}
